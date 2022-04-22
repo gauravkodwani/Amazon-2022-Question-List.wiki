@@ -323,6 +323,8 @@
     ## Time Complexity = O(logN)
     ## Space Complexity = O(1)
 
+***
+
 ## Q9
     Write a program to count the number of array elements in the range [L,R] which divides all numbers in the range [L,R].
 
@@ -355,6 +357,8 @@
     input : limit ,array
     output : return count of all possible combinations
 
+***
+
 ## Q11
 
     You are given a list of songs where the ith song has a duration of time[i] seconds.
@@ -377,3 +381,123 @@
     Input: time = [60,60,60]
     Output: 3
     Explanation: All three pairs have a total duration of 120, which is divisible by 60.
+
+## Solution
+
+    int numPairsDivisibleBy60(vector<int>& time) {
+        vector<int> c(60);
+        int res = 0;
+        for (int t : time) {
+            res += c[(600 - t) % 60];
+            c[t % 60] += 1;
+        }
+        return res;
+    }
+
+
+***
+
+## Q12
+
+    On an infinite plane, a robot initially stands at (0, 0) and faces north. Note that:
+
+    The north direction is the positive direction of the y-axis.
+    The south direction is the negative direction of the y-axis.
+    The east direction is the positive direction of the x-axis.
+    The west direction is the negative direction of the x-axis.
+    The robot can receive one of three instructions:
+
+    "G": go straight 1 unit.
+    "L": turn 90 degrees to the left (i.e., anti-clockwise direction).
+    "R": turn 90 degrees to the right (i.e., clockwise direction).
+    The robot performs the instructions given in order, and repeats them forever.
+
+    Return true if and only if there exists a circle in the plane such that the robot never leaves the circle.
+
+## Example 1:
+    Input: instructions = "GGLLGG"
+    Output: true
+    Explanation: The robot is initially at (0, 0) facing the north direction.
+    "G": move one step. Position: (0, 1). Direction: North.
+    "G": move one step. Position: (0, 2). Direction: North.
+    "L": turn 90 degrees anti-clockwise. Position: (0, 2). Direction: West.
+    "L": turn 90 degrees anti-clockwise. Position: (0, 2). Direction: South.
+    "G": move one step. Position: (0, 1). Direction: South.
+    "G": move one step. Position: (0, 0). Direction: South.
+    Repeating the instructions, the robot goes into the cycle: (0, 0) --> (0, 1) --> (0, 2) --> (0, 1) --> (0, 0).
+    Based on that, we return true.
+
+Example 2:
+    Input: instructions = "GG"
+    Output: false
+    Explanation: The robot is initially at (0, 0) facing the north direction.
+    "G": move one step. Position: (0, 1). Direction: North.
+    "G": move one step. Position: (0, 2). Direction: North.
+    Repeating the instructions, keeps advancing in the north direction and does not go into cycles.
+    Based on that, we return false.
+
+## Solution
+    bool isRobotBounded(string instructions) {
+        int x = 0, y = 0, i = 0;
+        vector<vector<int>> d = {{0, 1}, {1, 0}, {0, -1}, { -1, 0}};
+        for (char & ins : instructions)
+            if (ins == 'R')
+                i = (i + 1) % 4;
+            else if (ins == 'L')
+                i = (i + 3) % 4;
+            else
+                x += d[i][0], y += d[i][1];
+        return x == 0 && y == 0 || i > 0;
+    }
+   
+
+***
+
+## Q13
+
+    You are given nums, an array of positive integers of size 2 * n. You must perform n operations on this array.
+
+    In the ith operation (1-indexed), you will:
+
+    Choose two elements, x and y.
+    Receive a score of i * gcd(x, y).
+    Remove x and y from nums.
+    Return the maximum score you can receive after performing n operations.
+
+    The function gcd(x, y) is the greatest common divisor of x and y.
+
+## Example 1:
+    Input: nums = [1,2]
+    Output: 1
+    Explanation: The optimal choice of operations is:
+    (1 * gcd(1, 2)) = 1
+
+## Example 2:
+    Input: nums = [3,4,6,8]
+    Output: 11
+    Explanation: The optimal choice of operations is:
+    (1 * gcd(3, 6)) + (2 * gcd(4, 8)) = 3 + 8 = 11
+
+## Example 3:
+    Input: nums = [1,2,3,4,5,6]
+    Output: 14
+    Explanation: The optimal choice of operations is:
+    (1 * gcd(1, 5)) + (2 * gcd(2, 4)) + (3 * gcd(3, 6)) = 1 + 4 + 9 = 14
+
+## Solution
+
+    int dp[8][16384] = {};
+    int maxScore(vector<int>& n, int i = 1, int mask = 0) {
+        if (i > n.size() / 2)
+            return 0;
+        if (!dp[i][mask])
+            for (int j = 0; j < n.size(); ++j)
+                for (auto k = j + 1; k < n.size(); ++k) {
+                    int new_mask = (1 << j) + (1 << k);
+                    if ((mask & new_mask) == 0)
+                        dp[i][mask] = max(dp[i][mask], i * __gcd(n[j], n[k]) + maxScore(n, i + 1, mask + new_mask));
+                }
+        return dp[i][mask];
+    }
+
+***
