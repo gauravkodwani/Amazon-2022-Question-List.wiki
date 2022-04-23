@@ -53,7 +53,7 @@
 
 ![image](https://user-images.githubusercontent.com/25654651/164752150-8f2d8823-b7f6-4a17-95a4-2f430c59189b.png)
 
-## Example 1:
+### Example 1:
     Input: points = [[1,3],[-2,2]], k = 1
     Output: [[-2,2]]
     Explanation:
@@ -62,7 +62,7 @@
     Since sqrt(8) < sqrt(10), (-2, 2) is closer to the origin.
     We only want the closest k = 1 points from the origin, so the answer is just [[-2,2]].
 
-## Example 2:
+### Example 2:
     Input: points = [[3,3],[5,-1],[-2,4]], k = 2
     Output: [[3,3],[-2,4]]
     Explanation: The answer [[-2,4],[3,3]] would also be accepted.
@@ -366,7 +366,7 @@
     Return the number of pairs of songs for which their total duration in seconds is divisible by 60. Formally, we want the number of indices i, j such that i < j with (time[i] + time[j]) % 60 == 0.
 
 
-## Example 1:
+### Example 1:
 
     Input: time = [30,20,150,100,40]
     Output: 3
@@ -376,7 +376,7 @@
     (time[1] = 20, time[4] = 40): total duration 60
 
 
-## Example 2:
+### Example 2:
 
     Input: time = [60,60,60]
     Output: 3
@@ -414,7 +414,7 @@
 
     Return true if and only if there exists a circle in the plane such that the robot never leaves the circle.
 
-## Example 1:
+### Example 1:
     Input: instructions = "GGLLGG"
     Output: true
     Explanation: The robot is initially at (0, 0) facing the north direction.
@@ -466,19 +466,19 @@ Example 2:
 
     The function gcd(x, y) is the greatest common divisor of x and y.
 
-## Example 1:
+### Example 1:
     Input: nums = [1,2]
     Output: 1
     Explanation: The optimal choice of operations is:
     (1 * gcd(1, 2)) = 1
 
-## Example 2:
+### Example 2:
     Input: nums = [3,4,6,8]
     Output: 11
     Explanation: The optimal choice of operations is:
     (1 * gcd(3, 6)) + (2 * gcd(4, 8)) = 3 + 8 = 11
 
-## Example 3:
+### Example 3:
     Input: nums = [1,2,3,4,5,6]
     Output: 14
     Explanation: The optimal choice of operations is:
@@ -506,7 +506,7 @@ Example 2:
 
     A customer wants to buy a pair of jeans, a pair of shoes, a skirt, and a top but has a limited budget in dollars. Given different pricing options for each product, determine how many options our customer has to buy 1 of each product. You cannot spend more money than the budgeted amount.
 
-## Example
+### Example
     priceOfJeans = [2, 3]
     priceOfShoes = [4]
     priceOfSkirts = [2, 3]
@@ -576,7 +576,7 @@ Example 2:
 
     Return the maximum total number of units that can be put on the truck.
 
-## Example 1:
+### Example 1:
 
     Input: boxTypes = [[1,3],[2,2],[3,1]], truckSize = 4
     Output: 8
@@ -587,7 +587,7 @@ Example 2:
     You can take all the boxes of the first and second types, and one box of the third type.
     The total number of units will be = (1 * 3) + (2 * 2) + (1 * 1) = 8.
 
-## Example 2:
+### Example 2:
 
     Input: boxTypes = [[5,10],[2,5],[4,7],[3,9]], truckSize = 10
     Output: 91
@@ -618,7 +618,7 @@ Example 2:
 
     Return the key of the keypress that had the longest duration. If there are multiple such keypresses, return the lexicographically largest key of the keypresses.
 
-## Example 1:
+### Example 1:
 
     Input: releaseTimes = [9,29,49,50], keysPressed = "cbcd"
     Output: "c"
@@ -630,7 +630,7 @@ Example 2:
     The longest of these was the keypress for 'b' and the second keypress for 'c', both with duration 20.
     'c' is lexicographically larger than 'b', so the answer is 'c'.
 
-## Example 2:
+### Example 2:
 
     Input: releaseTimes = [12,23,36,46,62], keysPressed = "spuda"
     Output: "a"
@@ -676,13 +676,13 @@ Q17
 
     Return the maximum possible average pass ratio after assigning the extraStudents students. Answers within 10-5 of the actual answer will be accepted.
 
-## Example 1:
+### Example 1:
 
     Input: classes = [[1,2],[3,5],[2,2]], extraStudents = 2
     Output: 0.78333
     Explanation: You can assign the two extra students to the first class. The average pass ratio will be equal to (3/4 + 3/5 + 2/2) / 3 = 0.78333.
 
-## Example 2:
+### Example 2:
 
     Input: classes = [[2,4],[3,9],[4,5],[2,10]], extraStudents = 4
     Output: 0.53485
@@ -718,7 +718,7 @@ Q18
     Constraints
     The input string does not contain any leading 0s.
 
-## Example 1:
+### Example 1:
 
     Input: "31173"
     Output: 6
@@ -836,7 +836,7 @@ Q19
     verticalCuts[j] is the distance from the left of the rectangular cake to the jth vertical cut.
     Return the maximum area of a piece of cake after you cut at each horizontal and vertical position provided in the arrays horizontalCuts and verticalCuts. Since the answer can be a large number, return this modulo 109 + 7.
     
-## Example 1:
+### Example 1:
 
 ![image](https://user-images.githubusercontent.com/25654651/164943600-77bc1812-0378-42ee-8c5a-03c7f01cb903.png)
 
@@ -844,7 +844,7 @@ Q19
     Output: 4 
     Explanation: The figure above represents the given rectangular cake. Red lines are the horizontal and vertical cuts. After you cut the cake, the green piece of cake has the maximum area.
 
-## Example 2:
+### Example 2:
 
 ![image](https://user-images.githubusercontent.com/25654651/164943605-031c342c-e6be-4398-8c67-fc1318a7bff3.png)
 
@@ -852,7 +852,7 @@ Q19
     Output: 6
     Explanation: The figure above represents the given rectangular cake. Red lines are the horizontal and vertical cuts. After you cut the cake, the green and yellow pieces of cake have the maximum area.
 
-## Example 3:
+### Example 3:
 
     Input: h = 5, w = 4, horizontalCuts = [3], verticalCuts = [3]
     Output: 9
@@ -890,7 +890,7 @@ Q19
 
     Return the minimum difficulty of a job schedule. If you cannot find a schedule for the jobs return -1.
 
-## Example 1:
+### Example 1:
 
 ![image](https://user-images.githubusercontent.com/25654651/164943670-08799293-d9dc-4f18-a881-b40da7f6c06f.png)
 
@@ -900,13 +900,13 @@ Q19
     Second day you can finish the last job, total difficulty = 1.
     The difficulty of the schedule = 6 + 1 = 7 
 
-## Example 2:
+### Example 2:
 
     Input: jobDifficulty = [9,9,9], d = 4
     Output: -1
     Explanation: If you finish a job per day you will still have a free day. you cannot find a schedule for the given jobs.
 
-## Example 3:
+### Example 3:
 
     Input: jobDifficulty = [1,1,1], d = 3
     Output: 3
@@ -943,7 +943,7 @@ Q19
     Write a function that takes a list of numbers and a target number, and then returns the number of unique pairs that add up to the target number.
     [X, Y] and [Y, X] are considered the same pair, and not unique.
 
-## Example 1:
+### Example 1:
 
     Input: [1, 1, 2, 45, 46, 46], target = 47
     Output: 2
@@ -952,7 +952,7 @@ Q19
     1 + 46 = 47
     2 + 45 = 47
 
-## Example 2:
+### Example 2:
 
     Input: [1, 1], target = 2
     Output: 1
@@ -960,7 +960,7 @@ Q19
     Explanation:
     1 + 1 = 2
 
-## Example 3:
+### Example 3:
 
     Input: [1, 5, 1, 5], target = 6
     Output: 1
@@ -988,14 +988,14 @@ Q19
     Given an array of strings words and an integer k, return the k most frequent strings.
     Return the answer sorted by the frequency from highest to lowest. Sort the words with the same frequency by their lexicographical order.
 
-## Example 1:
+### Example 1:
 
     Input: words = ["i","love","leetcode","i","love","coding"], k = 2
     Output: ["i","love"]
     Explanation: "i" and "love" are the two most frequent words.
     Note that "i" comes before "love" due to a lower alphabetical order.
 
-## Example 2:
+### Example 2:
 
     Input: words = ["the","day","is","sunny","the","the","the","sunny","is","is"], k = 4
     Output: ["the","is","sunny","day"]
@@ -1055,7 +1055,7 @@ Q19
     The digit-logs maintain their relative ordering.
     Return the final order of the logs.
 
-## Example 1:
+### Example 1:
 
     Input: logs = ["dig1 8 1 5 1","let1 art can","dig2 3 6","let2 own kit dig","let3 art zero"]
     Output: ["let1 art can","let3 art zero","let2 own kit dig","dig1 8 1 5 1","dig2 3 6"]
@@ -1063,7 +1063,7 @@ Q19
     The letter-log contents are all different, so their ordering is "art can", "art zero", "own kit dig".
     The digit-logs have a relative order of "dig1 8 1 5 1", "dig2 3 6".
 
-## Example 2:
+### Example 2:
 
     Input: logs = ["a1 9 2 3 1","g1 act car","zo4 4 7","ab1 off key dog","a8 act zoo"]
     Output: ["g1 act car","a8 act zoo","ab1 off key dog","a1 9 2 3 1","zo4 4 7"]
@@ -1108,7 +1108,7 @@ Q19
 
     Return the minimum degree of a connected trio in the graph, or -1 if the graph has no connected trios.
 
-## Example 1:
+### Example 1:
 
 ![image](https://user-images.githubusercontent.com/25654651/164943921-121138ee-0f80-4345-a72c-ff2711075294.png)
 
@@ -1116,7 +1116,7 @@ Q19
     Output: 3
     Explanation: There is exactly one trio, which is [1,2,3]. The edges that form its degree are bolded in the figure above.
 
-## Example 2:
+### Example 2:
 
 ![image](https://user-images.githubusercontent.com/25654651/164943927-987c74b5-8601-4a6c-837f-5706ce174f61.png)
 
@@ -1160,7 +1160,7 @@ Q19
 
     Given array, return the index of the least absolute difference of the averages from two parts of the array
     
-## Example 1:
+### Example 1:
 
     5
     1 3 2 4 5
