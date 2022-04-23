@@ -35,7 +35,8 @@
 
 ***
 
-## Q2 Min cost to join ropes of given lengths (https://www.geeksforgeeks.org/connect-n-ropes-minimum-cost/)
+## Q2 
+    Min cost to join ropes of given lengths (https://www.geeksforgeeks.org/connect-n-ropes-minimum-cost/)
 
 ## Solution
 
