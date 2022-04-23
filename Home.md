@@ -667,7 +667,7 @@ Example 2:
 
 ***
 
-Q17
+## Q17
 
     There is a school that has classes of students and each class will be having a final exam. You are given a 2D integer array classes, where classes[i] = [passi, totali]. You know beforehand that in the ith class, there are totali total students, but only passi number of students will pass the exam.
 
@@ -710,7 +710,7 @@ Q17
 
 ***
 
-Q18
+## Q18
 
     Given a string made up of integers 0 to 9, count the number of ways to split the string into prime numbers in the range of 2 to 1000 inclusive, using up all the characters in the string.
 
@@ -830,7 +830,7 @@ Q18
 
 ***
 
-Q19
+## Q19
 
     You are given a rectangular cake of size h x w and two arrays of integers horizontalCuts and verticalCuts where:
     horizontalCuts[i] is the distance from the top of the rectangular cake to the ith horizontal cut and similarly, and
