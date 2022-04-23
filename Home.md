@@ -32,6 +32,31 @@
                 month = len(l)
         return month
 
+### My Solution
+
+    def findEarliestMonth(stockPrices):
+        month = 0
+        change = max(stockPrices)
+        rightSum = leftSum = 0
+        for stockPrice in stockPrices:
+            rightSum += stockPrice
+        leftCount = 0
+        rightCount = len(stockPrices)
+        
+        for i in range(len(stockPrices) - 1):
+            leftCount += 1
+            leftSum += stockPrices[i]
+            rightCount -= 1
+            rightSum -= stockPrices[i]
+            
+            leftAvg = leftSum // leftCount
+            rightAvg = rightSum // rightCount
+            
+            if change > abs(leftAvg - rightAvg):
+                month = i + 1
+                change = abs(leftAvg - rightAvg)
+            
+        return month
 
 ***
 
