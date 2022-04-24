@@ -10,7 +10,7 @@
     If there are several such months, return the earliest month.
 
 
-## Solution
+### Solution
 
    
       def findEarliestMonth(stockPrice):
@@ -109,7 +109,7 @@
     Output: [[3,3],[-2,4]]
     Explanation: The answer [[-2,4],[3,3]] would also be accepted.
 
-## Solution
+### Solution
 
     class Solution {
     public:
@@ -193,7 +193,7 @@
     returns int[], the ideal days in sorted ascending
 
 
-## Solution
+### Solution
 
 
     def idealDays(days, k):
@@ -274,7 +274,7 @@
 
     No lower starting health will allow a win.
 
-## Solution
+### Solution
 
     def findMinHealth(power, armor):
         n = len(power)
@@ -298,7 +298,7 @@
     vowels={'a', 'e', 'i', 'o', 'u'}, and rest of letters are all consonant.
     (Only lower alphabet letters)
 
-## Solution
+### Solution
 
     **https://leetcode.com/discuss/interview-question/1471459/Amazon-OA**
 
@@ -364,7 +364,7 @@
     result[0] = 1 // as John placed the last brick
     result[1] = 1 // only 1 brick was to be placed in the end"
 
-## Solution
+### Solution
 
     class solution{
         public int[] bricksAndWinner(int numberOfBricks){
@@ -433,6 +433,24 @@
     input : limit ,array
     output : return count of all possible combinations
 
+## Soltion
+
+    def possibleSubArray(arr, K):
+        result = 0;
+        for i in range(len(arr)):
+            Max = arr[i]
+            Min = arr[i]
+            for j in range(i, len(arr)):
+                p = arr[j]
+                Max = max(Max, p);
+                Min = min(Min, p);
+                if Max - Min <= K:
+                    result += 1
+            
+        # result += j - i;
+
+        return result;
+
 ***
 
 ## Q11
@@ -458,7 +476,7 @@
     Output: 3
     Explanation: All three pairs have a total duration of 120, which is divisible by 60.
 
-## Solution
+### Solution
 
     int numPairsDivisibleBy60(vector<int>& time) {
         vector<int> c(60);
@@ -512,7 +530,7 @@ Example 2:
     Repeating the instructions, keeps advancing in the north direction and does not go into cycles.
     Based on that, we return false.
 
-## Solution
+### Solution
     bool isRobotBounded(string instructions) {
         int x = 0, y = 0, i = 0;
         vector<vector<int>> d = {{0, 1}, {1, 0}, {0, -1}, { -1, 0}};
@@ -560,7 +578,7 @@ Example 2:
     Explanation: The optimal choice of operations is:
     (1 * gcd(1, 5)) + (2 * gcd(2, 4)) + (3 * gcd(3, 6)) = 1 + 4 + 9 = 14
 
-## Solution
+### Solution
 
     int dp[8][16384] = {};
     int maxScore(vector<int>& n, int i = 1, int mask = 0) {
@@ -608,7 +626,7 @@ Example 2:
     1 ≤ price of each item ≤ 109
     Note: a, b, c and d are the sizes of the four price arrays
 
-## Solution
+### Solution
 
     def shoppingOptions(pairOfJeans, pairOfShoes, pairOfSkirts, pairOfTops, dollars):
         """
@@ -668,7 +686,7 @@ Example 2:
     Input: boxTypes = [[5,10],[2,5],[4,7],[3,9]], truckSize = 10
     Output: 91
 
-## Solution
+### Solution
     class Solution:
         def maximumUnits(self, B: List[List[int]], T: int) -> int:
             B.sort(key=lambda x: x[1], reverse=True)
@@ -718,7 +736,7 @@ Example 2:
     Keypress for 'a' had a duration of 62 - 46 = 16.
     The longest of these was the keypress for 'a' with duration 16.
 
-## Solution
+### Solution
 
     DESCRIPTION: This question asks for the key with largest duration releaseTimes[i] - releaseTimes[i - 1]. We can simple loop through each release time and calculate its difference to the previous time. If multiple characters have the same duration, we want to use the lexicographically largest.
     
@@ -763,7 +781,7 @@ Example 2:
     Input: classes = [[2,4],[3,9],[4,5],[2,10]], extraStudents = 4
     Output: 0.53485
 
-## Solution
+### Solution
 
     double maxAverageRatio(vector<vector<int>>& classes, int extraStudents) {
         auto profit = [&](double pass, double total) {
@@ -808,7 +826,7 @@ Example 2:
     [311, 7, 3]
     [311, 73]
 
-## Solution
+### Solution
 
     // C++ implementation to count total
     // number of ways to split a
@@ -933,7 +951,7 @@ Example 2:
     Input: h = 5, w = 4, horizontalCuts = [3], verticalCuts = [3]
     Output: 9
 
-## Solution
+### Solution
 
     int maxArea(int h, int w, vector<int>& hCuts, vector<int>& vCuts) {
         sort(begin(hCuts), end(hCuts));
@@ -988,7 +1006,7 @@ Example 2:
     Output: 3
     Explanation: The schedule is one job per day. total difficulty will be 3.
 
-## Solution
+### Solution
 
     const minDifficulty = (A, D) => {
         let n = A.length, inf = Infinity, maxd;
@@ -1077,7 +1095,7 @@ Example 2:
     Output: ["the","is","sunny","day"]
     Explanation: "the", "is", "sunny" and "day" are the four most frequent words, with the number of occurrence being 4, 3, 2 and 1 respectively.
  
-## Solution
+### Solution
 
     from heapq import heappop, heappush
     import re
@@ -1144,7 +1162,7 @@ Example 2:
     Input: logs = ["a1 9 2 3 1","g1 act car","zo4 4 7","ab1 off key dog","a8 act zoo"]
     Output: ["g1 act car","a8 act zoo","ab1 off key dog","a1 9 2 3 1","zo4 4 7"]
 
-## Solution
+### Solution
 
     public String[] reorderLogFiles(String[] logs) {
             
@@ -1203,7 +1221,7 @@ Example 2:
     2) [2,5,6] with degree 2.
     3) [5,6,7] with degree 2.
 
-## Solution
+### Solution
 
     int minTrioDegree(int n, vector<vector<int>>& edges) {
         vector<set<int>> al(n + 1);
@@ -1228,7 +1246,7 @@ Example 2:
 
     Given array, delete the maximum contiguous subarray of size k from the original array and return the sum
 
-## Solution
+### Solution
 
     Approach: Find maximum contiguous subarray sum of size k, subract from the sum of original array
 
