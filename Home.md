@@ -620,7 +620,9 @@ Example 2:
 
 ## Q14
 
-    A customer wants to buy a pair of jeans, a pair of shoes, a skirt, and a top but has a limited budget in dollars. Given different pricing options for each product, determine how many options our customer has to buy 1 of each product. You cannot spend more money than the budgeted amount.
+    A customer wants to buy a pair of jeans, a pair of shoes, a skirt, and a top but has a limited budget in dollars. 
+    Given different pricing options for each product, determine how many options our customer has to buy 1 of each 
+    product. You cannot spend more money than the budgeted amount.
 
 ### Example
     priceOfJeans = [2, 3]
