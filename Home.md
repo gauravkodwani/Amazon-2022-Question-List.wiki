@@ -145,6 +145,10 @@
         }
     };
 
+### My Solution
+
+    https://leetcode.com/problems/k-closest-points-to-origin/solution/
+
 
 ***
 
