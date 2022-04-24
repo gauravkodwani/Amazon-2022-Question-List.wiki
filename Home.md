@@ -488,6 +488,15 @@
         return res;
     }
 
+### My Solution
+    def numPairsDivisibleBy60(time):
+        result = 0
+        c = [0 for _ in range(60)]
+        for t in time:
+            result += c[(60 - t) % 60]
+            c[t % 60] += 1
+        return result
+
 
 ***
 
