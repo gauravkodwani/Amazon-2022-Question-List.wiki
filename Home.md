@@ -631,11 +631,14 @@ Example 2:
     priceOfTops = [1, 2]
     budgeted = 10
 
-    The customer must buy shoes for 4 dollars since there is only one option. This leaves 6 dollars to spend on the other 3 items. Combinations of prices paid for jeans, skirts, and tops respectively that add up to 6 dollars or less are [2, 2, 2], [2, 2, 1], [3, 2, 1], [2, 3, 1]. There are 4 ways the customer can purchase all 4 items.
+    The customer must buy shoes for 4 dollars since there is only one option. This leaves 6 dollars to spend on the 
+    other 3 items. Combinations of prices paid for jeans, skirts, and tops respectively that add up to 6 dollars or 
+    less are [2, 2, 2], [2, 2, 1], [3, 2, 1], [2, 3, 1]. There are 4 ways the customer can purchase all 4 items.
 
     Function Description
 
-    Complete the getNumberOfOptions function in the editor below. The function must return an integer which represents the number of options present to buy the four items.
+    Complete the getNumberOfOptions function in the editor below. The function must return an integer which 
+    represents the number of options present to buy the four items.
 
     getNumberOfOptions has 5 parameters:
     int[] priceOfJeans: An integer array, which contains the prices of the pairs of jeans available.
