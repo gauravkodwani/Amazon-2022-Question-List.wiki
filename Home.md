@@ -219,7 +219,9 @@
 
 ![image](https://user-images.githubusercontent.com/25654651/164773937-ac6d8b22-8928-4d23-b44c-350024155d06.png)
 
-    Amazon warehouse has a group of n items of various wirghts lined up in a row. A segment of contiguously placed items can be shipped ogether if only if the difference betweeen the weihts of the heaviest and lightest item differs by at most k to avoid load imbalance.  
+    Amazon warehouse has a group of n items of various wirghts lined up in a row. A segment of contiguously 
+    placed items can be shipped ogether if only if the difference betweeen the weihts of the heaviest and 
+    lightest item differs by at most k to avoid load imbalance.  
 
     Given the weights of the n items and an integer k, fine the number of segments of items that can be shipped together.  
 
