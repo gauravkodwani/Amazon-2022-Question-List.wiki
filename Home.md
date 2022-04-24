@@ -298,6 +298,23 @@
     vowels={'a', 'e', 'i', 'o', 'u'}, and rest of letters are all consonant.
     (Only lower alphabet letters)
 
+## Solution
+
+    password = "thisisbeautiful"
+    vowels = {'a', 'e', 'i', 'o', 'u'}
+    count = 0
+
+    v_found, c_found = False, False        
+    for p in password:
+      if p in vowels:
+        c_found = True
+      else:
+        v_found = True
+      if v_found and c_found:
+        count += 1
+        v_found, c_found = False, False
+    print(count)
+
   
 ## Q8
 
