@@ -552,7 +552,20 @@ Example 2:
                 x += d[i][0], y += d[i][1];
         return x == 0 && y == 0 || i > 0;
     }
-   
+
+### My Solution
+    def isRobotBounded(instructions):
+        x = y = i = 0
+        d = [(0, 1), (1, 0), (0, -1), (-1, 0)]
+        for inst in instructions:
+            if inst == 'R':
+                i = (i + 1) % 4
+            elif inst == 'L':
+                i = (i + 3) % 4
+            else:
+                x += d[i][0]
+                y += d[i][1]
+        return x == 0 and y == 0 or i > 0   
 
 ***
 
