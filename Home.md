@@ -300,6 +300,9 @@
 
 ## Solution
 
+    **https://leetcode.com/discuss/interview-question/1471459/Amazon-OA**
+
+
     password = "thisisbeautiful"
     vowels = {'a', 'e', 'i', 'o', 'u'}
     count = 0
