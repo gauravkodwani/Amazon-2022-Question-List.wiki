@@ -685,6 +685,42 @@ Example 2:
                 
         return count
 
+### Solution
+
+    def shoppingOptions(pairOfJeans, pairOfShoes, pairOfSkirts, pairOfTops, dollars):
+        """
+        :type pairOfJeans: List[int]
+        :type pairOfShoes: List[int]
+        :type pairOfSkirts: List[int]
+        :type pairOfTops: List[int]
+        :type dollars: int
+        :rtype: int
+        """
+        
+        hash_map = {}
+        count = 0
+        
+        for a in pairOfJeans:
+            for b in pairOfShoes:
+                curr_sum = a+b
+                if curr_sum in hash_map:
+                    hash_map[curr_sum] += 1
+                else:
+                    hash_map[curr_sum] = 1
+        print(hash_map)
+        for c in pairOfSkirts:
+            for d in pairOfTops:
+                curr_val = dollars - (c + d)
+                for key, value in hash_map.items():
+                    if key <= curr_val:
+                        count += value
+                # li_keys = [k for k in hash_map if k <= curr_val]
+                # values = [hash_map.get(k) for k in li_keys]
+                # print(curr_val, li_keys, values)
+                # count += sum(values)
+                
+        return count
+
 ***
 
 ## Q15
