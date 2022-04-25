@@ -891,6 +891,8 @@ Example 2:
 
 ### Solution
 
+    https://www.geeksforgeeks.org/count-of-ways-to-split-a-given-number-into-prime-segments/
+
     // C++ implementation to count total
     // number of ways to split a
     // string to get prime numbers
