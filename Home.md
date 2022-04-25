@@ -1036,7 +1036,9 @@ Example 2:
 
 ![image](https://user-images.githubusercontent.com/25654651/164943635-47403a2f-ba76-49ac-8001-9acbf001e80b.png)
 
+### Solution
 
+    Similar approach - https://leetcode.com/problems/cheapest-flights-within-k-stops/
 ***
 
 ## Q21
