@@ -685,7 +685,7 @@ Example 2:
                 
         return count
 
-### Solution
+### My Solution
 
     def shoppingOptions(pairOfJeans, pairOfShoes, pairOfSkirts, pairOfTops, dollars):
         """
